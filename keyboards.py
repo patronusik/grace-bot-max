@@ -1,16 +1,11 @@
 from maxbot.types import InlineKeyboardMarkup, InlineKeyboardButton
 from config import CHANNEL_URL, SITE_URL, FORM_URL
 
-# --- ПРОВЕРКА ПОДПИСКИ ---
-subscribe_kb = InlineKeyboardMarkup(inline_keyboard=[
-    [InlineKeyboardButton(text="📢 Открыть канал", url=CHANNEL_URL)],
-    [InlineKeyboardButton(text="✅ Я подписан", callback_data="check_sub")]
-])
-
 # --- ГЛАВНОЕ МЕНЮ ---
 main_menu_kb = InlineKeyboardMarkup(inline_keyboard=[
     [InlineKeyboardButton(text="🎗️ О художественной гимнастике", callback_data="about")],
     [InlineKeyboardButton(text="📍 Адреса учреждения", callback_data="addresses")],
+    [InlineKeyboardButton(text="🏃 Физкультурно-оздоровительные занятия", callback_data="health_group")],
     [InlineKeyboardButton(text="💳 Платные услуги", url="https://school-grace.astrobl.ru/deyatelnost/platnye-uslugi")],
     [InlineKeyboardButton(text="❓ Часто задаваемые вопросы", callback_data="support_menu")],
     [InlineKeyboardButton(text="📞 Контактная информация", callback_data="contacts")],
